@@ -1,4 +1,4 @@
-hello 
+hello from Jack
 bye 
 additional line 
 from GitHub
